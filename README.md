@@ -1,4 +1,4 @@
-<a href="https://s0vers.com"><img src="https://s0vers.com/opengraph-image" width="100%" alt="s0vers: a faceless figure made of TV static, on a curved screen" /></a>
+## Hi, I’m Sovers.
 
 Sovers Tonmoy Pandey, or s0vers online. Based in Dhaka.<br />
 I write software and spend most evenings building with AI agents.
